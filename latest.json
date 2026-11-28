@@ -1,5 +1,5 @@
 {
-  "version": "1.4.22",
-  "notes": "صور جديدة للقهوة التركي والنسكافيه والشاي والكركديه والينسون والإندومي والكورنفليكس، مع تصحيح صورة الكورنفليكس.",
-  "downloadUrl": "https://github.com/yousrasirelkhatim/shop-pos-manager/releases/download/v1.4.22/Shop.POS.Setup.1.4.22.exe"
+  "version": "1.4.23",
+  "notes": "إصلاح زر تطبيق التحديث على ويندوز (صلاحيات التثبيت)، مع أيقونات المشروبات والمنتجات الجديدة.",
+  "downloadUrl": "https://github.com/yousrasirelkhatim/shop-pos-manager/releases/download/v1.4.23/Shop.POS.Setup.1.4.23.exe"
 }
